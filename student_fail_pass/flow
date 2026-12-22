@@ -1,0 +1,8 @@
+deep learning project
+.venv
+requirements.txt
+dataset.csv
+main.py->model creation code
+app.py->ui
+dense->hidden layers
+sequential->pipeline
